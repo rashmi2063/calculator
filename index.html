@@ -1,0 +1,51 @@
+<html>
+    <head>
+        <title>Calculator</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="main">
+            <h1 style="color: rgb(194, 162, 224);">Calculator</h1>
+            <div class="cal">
+                <input type="text" style="text-align: right;" id="inp" readonly>
+                <div class="btns">
+                    <div class="buttons">
+                    <button onclick="clearBox()"    class="oddbtn">AC</button>
+                    <button onclick="addDigitOrSymbol('%')">%</button>
+                    <button onclick="undoBox()"     class="oddbtn">DEL</button>
+                    <button onclick="addDigitOrSymbol('/')">/</button>
+                </div>
+                 <div class="buttons">
+                    <button onclick="addDigitOrSymbol(7)">7</button>
+                    <button onclick="addDigitOrSymbol(8)">8</button>
+                    <button onclick="addDigitOrSymbol(9)">9</button>
+                    <button onclick="addDigitOrSymbol('*')">&#x2715</button>
+                </div>
+               <div class="buttons">
+                    <button onclick="addDigitOrSymbol(4)">4</button>
+                    <button onclick="addDigitOrSymbol(5)">5</button>
+                    <button onclick="addDigitOrSymbol(6)">6</button>
+                    <button onclick="addDigitOrSymbol('-')">-</button>
+                </div>
+                <div class="buttons">
+                    <button onclick="addDigitOrSymbol(1)">1</button>
+                    <button onclick="addDigitOrSymbol(2)">2</button>
+                    <button onclick="addDigitOrSymbol(3)">3</button>
+                    <button onclick="addDigitOrSymbol('+')">+</button>
+                </div>
+                <div class="buttons">
+                    <button onclick="addDigitOrSymbol('00')">00</button>
+                    <button onclick="addDigitOrSymbol(0)">0</button>
+                    <button onclick="addDigitOrSymbol('.')">.</button>
+                    <button onclick="getResult()"  class="oddbtn">=</button>
+                </div>
+                </div>
+                
+            </div>
+        </div>
+
+
+
+        <script src="script.js"></script>
+    </body>
+</html>
